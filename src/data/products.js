@@ -1,8 +1,10 @@
+const baseUrl = import.meta.env.BASE_URL
+
 export const products = [
   {
     id: 1,
     name: 'Midnight Indigo Dress',
-    image: '/images/dress-1.png',
+    image: `${baseUrl}images/dress-1.png`,
     originalPrice: 1999,
     discountPrice: 1499,
     colors: ['Blue', 'Indigo'],
@@ -12,7 +14,7 @@ export const products = [
   {
     id: 2,
     name: 'Sky Breeze Dress',
-    image: '/images/dress-2.png',
+    image: `${baseUrl}images/dress-2.png`,
     originalPrice: 2099,
     discountPrice: 1599,
     colors: ['Sky Blue', 'Teal'],
@@ -22,7 +24,7 @@ export const products = [
   {
     id: 3,
     name: 'Royal Noir Gown',
-    image: '/images/dress-3.png',
+    image: `${baseUrl}images/dress-3.png`,
     originalPrice: 1899,
     discountPrice: 1399,
     colors: ['Black', 'Noir'],
@@ -32,7 +34,7 @@ export const products = [
   {
     id: 4,
     name: 'Emerald Flow Dress',
-    image: '/images/dress-4.png',
+    image: `${baseUrl}images/dress-4.png`,
     originalPrice: 1999,
     discountPrice: 1499,
     colors: ['Green', 'Emerald'],
@@ -42,7 +44,7 @@ export const products = [
   {
     id: 5,
     name: 'Floral Garden Dress',
-    image: '/images/dress-5.png',
+    image: `${baseUrl}images/dress-5.png`,
     originalPrice: 2199,
     discountPrice: 1699,
     colors: ['Blue', 'Ethnic Print'],
@@ -52,7 +54,7 @@ export const products = [
   {
     id: 6,
     name: 'Classic Noir Ethnic Dress',
-    image: '/images/dress-6.png',
+    image: `${baseUrl}images/dress-6.png`,
     originalPrice: 2199,
     discountPrice: 1699,
     colors: ['Black', 'Ethnic Print'],
@@ -62,7 +64,7 @@ export const products = [
   {
     id: 7,
     name: 'Ivory Blossom Dress',
-    image: '/images/dress-7.png',
+    image: `${baseUrl}images/dress-7.png`,
     originalPrice: 1799,
     discountPrice: 1299,
     colors: ['White', 'Ivory'],
@@ -72,7 +74,7 @@ export const products = [
   {
     id: 8,
     name: 'Ocean Dot Dress',
-    image: '/images/dress-8.png',
+    image: `${baseUrl}images/dress-8.png`,
     originalPrice: 1899,
     discountPrice: 1399,
     colors: ['Green', 'Floral'],
@@ -82,7 +84,7 @@ export const products = [
   {
     id: 9,
     name: 'Polka Noir Dress',
-    image: '/images/dress-9.png',
+    image: `${baseUrl}images/dress-9.png`,
     originalPrice: 1999,
     discountPrice: 1499,
     colors: ['Blue', 'Printed'],
@@ -92,7 +94,7 @@ export const products = [
   {
     id: 10,
     name: 'Forest Charm Dress',
-    image: '/images/dress-10.png',
+    image: `${baseUrl}images/dress-10.png`,
     originalPrice: 1899,
     discountPrice: 1399,
     colors: ['Orange', 'Floral'],
@@ -102,7 +104,7 @@ export const products = [
   {
     id: 11,
     name: 'Sunset Bloom Dress',
-    image: '/images/dress-11.png',
+    image: `${baseUrl}images/dress-11.png`,
     originalPrice: 2099,
     discountPrice: 1599,
     colors: ['Blue', 'Noir Print'],
